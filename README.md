@@ -17,6 +17,20 @@ Each figure compares median time at peak load with that setup’s own baseline (
 
 [Full experiment in English](https://github.com/evgenmed/pg-arm64-bench/blob/main/README.en.md) · [Описание на русском](https://github.com/evgenmed/pg-arm64-bench/blob/main/README.md)
 
+## Private Android projects
+
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| **MediaSaver** | Saves media from shared links and converts WebM video for playback. | Java, yt-dlp, FFmpeg |
+| **GmailCleaner** | Maps mailbox storage by Gmail label so users can see which messages take up space. | Java, IMAP, SQLite, JavaScript |
+| **SleepinessMonitor** | Tracks daytime sleepiness offline with quick entries, reminders and charts for comparing ratings around meals. | Kotlin, Jetpack Compose, Room |
+| **TInvestExporter** | Exports portfolios and transaction histories from the T-Invest API as JSON files in a ZIP archive. | Kotlin, REST, JSON, ZIP |
+
+### In development
+
+- **TDKRaceHelper** · I’m designing a cycling race navigator for finding checkpoints and planning routes. The project includes navigation specifications, Android UI resources and a Java starter app.
+- **AlgoExpertAdvisor** · A Java and Gradle starter project for a trading app. The current build displays the app name and version. Trading functionality is still at the planning stage.
+
 ## Tools I use
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-326343?style=flat-square&logo=gnubash&logoColor=white)  
